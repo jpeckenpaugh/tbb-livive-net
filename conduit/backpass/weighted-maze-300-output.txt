@@ -1,0 +1,35 @@
+
+Hearing UNCLASSIFIED, root weight 100
+Round 1: (("H" . 9/10) ("W" . 1/10))
+Round 2: (("HI" . 9/20) ("HE" . 9/20) ("WH" . 1/10))
+Round 3: (("HI " . 9/20) ("HEL" . 9/20) ("WHA" . 1/10))
+Round 4: (("HI  " . 9/20) ("HELL" . 9/20) ("WHAT" . 1/10))
+Round 5: (("HI   " . 9/20) ("HELLO" . 9/20) ("WHAT?" . 1/10))
+One draw: "WHAT?"
+
+Hearing CLEAR, root weight 2
+Round 1: (("H" . 1))
+Round 2: (("HI" . 1/2) ("HE" . 1/2))
+Round 3: (("HI " . 1/2) ("HEL" . 1/2))
+Round 4: (("HI  " . 1/2) ("HELL" . 1/2))
+Round 5: (("HI   " . 1/2) ("HELLO" . 1/2))
+One draw: "HELLO"
+
+Hearing DOUBTFUL, root weight 1
+Round 1: (("W" . 1))
+Round 2: (("WH" . 1))
+Round 3: (("WHA" . 1))
+Round 4: (("WHAT" . 1))
+Round 5: (("WHAT?" . 1))
+One draw: "WHAT?"
+
+300 further draws per hearing condition in one SBCL process
+UNCLASSIFIED
+  "HI   ": 126 / 300 (expected 135)
+  "HELLO": 136 / 300 (expected 135)
+  "WHAT?": 38 / 300 (expected 30)
+CLEAR
+  "HI   ": 153 / 300 (expected 150)
+  "HELLO": 147 / 300 (expected 150)
+DOUBTFUL
+  "WHAT?": 300 / 300 (expected 300)
