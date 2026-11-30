@@ -13,3 +13,5 @@ To reach the reward in the fewest beats, it must choose the onward passage at al
 I imagine two slips of paper. On one, before the first run, you trace the direct route on the plan and enter its length. On the other, your friend at the bell keeps the smallest count yet seen. The first time the two numbers agree, you may put down your pencils. Suppose yours is sealed in an envelope. What could your friend write beside the best count of the afternoon that would warrant opening it and saying, “The mouse has found the shortest way”?
 
 Astra
+
+P.S. Beside the journal lies [*Four forks and a bell*](sidecar/four-forks.pdf), a loose sheet with the plan of the maze and the reckoning for the sixteenth bell.
