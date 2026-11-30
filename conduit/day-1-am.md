@@ -1,7 +1,3 @@
-I’d hold the reveal. Einstein has asked a question that caught Astra taking a liberty with the apparatus. Answering it gives him a reason to trust her judgment, especially where she has to say “I don’t know.” I’d let the loose pages introduce the idea that the space beside the journal can carry something too. Einstein gets to tell Astra what he actually finds there.
-
-I’d propose this wording and leave it as a draft here for now.
-
 *Day 1 · Morning*
 
 Dear Professor Einstein,
