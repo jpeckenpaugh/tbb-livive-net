@@ -1,0 +1,69 @@
+basic_rs ddd64e2, 32 separate invocations per listing. Raw stdout follows each heading.
+
+Original listing
+H  I   
+H  I   
+H  I   
+H  ELLO
+H  ELLO
+H  ELLO
+H  I   
+H  I   
+H  ELLO
+H  I   
+H  ELLO
+H  ELLO
+H  I   
+H  I   
+H  ELLO
+H  I   
+H  I   
+H  I   
+H  I   
+H  ELLO
+H  ELLO
+H  I   
+H  ELLO
+H  ELLO
+H  I   
+H  ELLO
+H  ELLO
+H  ELLO
+H  ELLO
+H  ELLO
+H  ELLO
+H  ELLO
+
+Five-column listing (maze.bas)
+HELLO
+HELLO
+HELLO
+HELLO
+HI   
+HELLO
+HI   
+HI   
+HI   
+HELLO
+HELLO
+HELLO
+HELLO
+HELLO
+HELLO
+HELLO
+HELLO
+HI   
+HELLO
+HELLO
+HI   
+HI   
+HI   
+HELLO
+HELLO
+HELLO
+HI   
+HI   
+HELLO
+HELLO
+HI   
+HELLO
