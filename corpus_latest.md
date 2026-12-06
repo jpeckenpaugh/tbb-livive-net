@@ -299,4 +299,6 @@ Across all 90 repos, unachieved targets, minor test failures (85/86), extraction
 - DNS resolution was not tested.
 - Creation/commit times are GitHub's, normalized to UTC. `tbb` has an imported/backdated history; `seekdepth-game` and `lumentera` have long dormancies between creation and revival.
 
+**Machine-readable.** `corpus.json` is generated from the §5 table by `tools/build_corpus_json.py`; it carries the same 90 IDs plus derived flags (`updated_2026_12`, `fork`, `backfilled`, `live_kind`). Regenerate it after any index edit. Raw evidence for the 2026-12-06 delta is preserved under `research/2026-12-06/`.
+
 **Frozen snapshots.** `corpus_nov_30.md` (80 repos, 2026-11-30) and `corpus_dec_06.md` (delta, 2026-12-06) are retained unchanged for provenance. This file, `corpus_latest.md`, is the current source of truth; future deltas should continue the index at #91 and append to §6.
