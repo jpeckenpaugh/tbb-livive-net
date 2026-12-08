@@ -1,0 +1,15 @@
+[project]
+name = "tbb-livive-net"
+version = "0.1.0"
+description = "Livive corpus index, research notes, and build tooling."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

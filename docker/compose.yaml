@@ -1,0 +1,8 @@
+services:
+  corpus-builder:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/app
+    command: ["python3", "tools/build_corpus_json.py"]

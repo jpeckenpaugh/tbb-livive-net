@@ -1,0 +1,6 @@
+[corpus]
+source = "corpus_latest.md"
+baseline = "corpus_nov_30.md"
+delta = "corpus_dec_06.md"
+output = "corpus.json"
+expected_count = 90
