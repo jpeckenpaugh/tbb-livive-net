@@ -4,6 +4,9 @@
 
 Research notes, session logs, and corpus indexing tools for the Livive ecosystem.
 
+Preface - https://youtu.be/aETEjjkEr7I?si=ez_KqpBMQgAkbxe8
+Episode 3 - https://www.youtube.com/watch?v=2dCIE9GYVJk
+
 ## Quickstart
 
 ```bash
